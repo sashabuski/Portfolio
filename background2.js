@@ -1,12 +1,12 @@
 let cnv;
 let bright = 99;
 var clearSpeed = 1;
-var inkhue = 0;
+var inkhue = 100;
 let a;
 let rs = [];
 let ls = [];
 
-let c = '#1A2EFF';
+let c = '#6671e4';
 let bg = '#efefef';
 
 
@@ -72,7 +72,7 @@ function draw() {
 
   // Set stroke properties
   strokeWeight(1); // Set a smaller stroke weight
-  stroke(0, 0, 255, 1); // Set a blue stroke color
+  stroke(102, 113, 228, 1); // Set a blue stroke color
 
   // Draw vertical lines
   for (let i = 1; i < cols; i++) {
@@ -109,10 +109,10 @@ function draw() {
   oldR = r;
   r = size - v;
 
-  let A = random (30,100);
-  let R = 0;
-  let G = 100;
-  let B = 50;
+  let A = random (10,30);
+  let R = 252;
+  let G = 150;
+  let B =557;
 
   for (let i = 0; i < splitNum; ++i) {
     oldX = x;

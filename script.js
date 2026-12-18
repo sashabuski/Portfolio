@@ -639,7 +639,6 @@ document.addEventListener("DOMContentLoaded", () => {
 const customCursor = document.getElementById("customCursor");
 
 if (customCursor && window.matchMedia("(pointer: fine)").matches) {
-
     let mouseX = 0;
     let mouseY = 0;
     let cursorX = 0;
@@ -649,11 +648,11 @@ if (customCursor && window.matchMedia("(pointer: fine)").matches) {
         mouseX = e.clientX;
         mouseY = e.clientY;
 
-      const clickable = e.target.closest(
-    ".cursor-hand-trigger, .bottombutton, .quicklink, .bottomLink, .screenshot"
-);
+        const clickable = e.target.closest(
+            ".cursor-hand-trigger, .bottombutton, .quicklink, .bottomLink, .screenshot"
+        );
 
-        customCursor.classList.toggle("visible", !!clickable);
+        customCursor.classList.toggle("clickable", !!clickable);
     });
 
     function animateCursor() {
