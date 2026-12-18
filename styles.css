@@ -614,18 +614,12 @@ letter-spacing: 2px;
     transform: translateY(9px);
 }
 
-/* Disable displacement on touch devices */
-@media (hover: none) {
-    .nav > a {
-        transform: none !important;
-    }
-}
 
 
 /* ================================
    CUSTOM CURSOR
 ================================ */
-@media (pointer: fine) {
+@media (any-pointer: fine), (pointer: coarse) {
     * {
         cursor: none !important;
     }
@@ -675,11 +669,7 @@ letter-spacing: 2px;
     }
 }
 
-@media (pointer: coarse) {
-    .custom-cursor {
-        display: none;
-    }
-}
+
     /* Hover rings */
 
     .cursor-rings {
@@ -791,11 +781,7 @@ letter-spacing: 2px;
 
 /* Restore native cursor on touch devices */
 
-@media (pointer: coarse) {
-    .custom-cursor {
-        display: none;
-    }
-}
+
 .custom-cursor {
     position: fixed;
     z-index: 2147483647 !important;

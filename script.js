@@ -638,8 +638,8 @@ document.addEventListener("DOMContentLoaded", () => {
 });
 const customCursor = document.getElementById("customCursor");
 
-if (customCursor && window.matchMedia("(pointer: fine)").matches) {
-    let mouseX = 0;
+if (customCursor) {
+      let mouseX = 0;
     let mouseY = 0;
     let cursorX = 0;
     let cursorY = 0;
