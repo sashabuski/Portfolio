@@ -110,9 +110,9 @@ function draw() {
   r = size - v;
 
   let A = random (10,30);
-  let R = 252;
-  let G = 150;
-  let B =557;
+  let R = 32;
+  let G = 253;
+  let B =128;
 
   for (let i = 0; i < splitNum; ++i) {
     oldX = x;
