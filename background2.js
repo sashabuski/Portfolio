@@ -65,8 +65,8 @@ function draw() {
 	}
 */
  
-  let cols = width/200; // Number of columns
-  let rows = height/200; // Number of rows
+  let cols = width/500; // Number of columns
+  let rows = height/500; // Number of rows
   let cellWidth = width / cols;
   let cellHeight = height / rows;
 
